@@ -1,3 +1,5 @@
 # Public pages
 
 One folder per game. `booblast/privacy.html`: https://imad-games.github.io/booblast/privacy.html (`booligans/` only sends old links there)
+
+`app-ads.txt` at the root covers every game (one AdMob publisher). Dosheesh: https://imad-games.github.io/dosheesh/privacy.html
