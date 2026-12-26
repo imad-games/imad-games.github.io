@@ -5,3 +5,5 @@ One folder per game. `booblast/privacy.html`: https://imad-games.github.io/boobl
 `app-ads.txt` at the root covers every game (one AdMob publisher). Dosheesh: https://imad-games.github.io/dosheesh/privacy.html
 
 Farkash: https://imad-games.github.io/farkash/privacy.html
+
+Humoula: https://imad-games.github.io/humoula/privacy.html
