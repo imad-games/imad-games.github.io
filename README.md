@@ -7,3 +7,5 @@ One folder per game. `booblast/privacy.html`: https://imad-games.github.io/boobl
 Farkash: https://imad-games.github.io/farkash/privacy.html
 
 Humoula: https://imad-games.github.io/humoula/privacy.html
+
+1001 Puzzles: https://imad-games.github.io/alflughz/privacy.html
