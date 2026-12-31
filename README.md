@@ -9,3 +9,5 @@ Farkash: https://imad-games.github.io/farkash/privacy.html
 Humoula: https://imad-games.github.io/humoula/privacy.html
 
 1001 Puzzles: https://imad-games.github.io/alflughz/privacy.html
+
+Falat: https://imad-games.github.io/falat/privacy.html
